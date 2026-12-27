@@ -1,0 +1,4 @@
+interface:
+  display_name: "外贸 B2B · GEO 采购问答与优化指南"
+  short_description: "模拟海外客户逐题查询，核对推荐和引用，汇总官网与站外改进指南"
+  default_prompt: "用 $b2b-geo 检查买家用 ChatGPT 找供应商时能否找到我们，先核对网页登录和测试范围，再交一份按优先级排列的 GEO 优化指南。"

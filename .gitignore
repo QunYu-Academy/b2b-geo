@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.DS_Store
+.venv/
+.env*
+/GEO/
+*.sqlite*
+outputs/
+dist/
